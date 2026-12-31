@@ -1,0 +1,2 @@
+# CShia has no runtime dependencies for v0.1.
+# This file is kept for convenience of contributors.
