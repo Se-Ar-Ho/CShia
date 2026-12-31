@@ -1,4 +1,4 @@
-# CShia — Control Shia
+# CShia | Control Shia
 
 > A tiny, human-friendly DSL for Android automation, written in Python.
 
@@ -10,4 +10,3 @@ short, readable commands to control an Android device. It is designed for
 
 ```bash
 pip install cshia
-```
